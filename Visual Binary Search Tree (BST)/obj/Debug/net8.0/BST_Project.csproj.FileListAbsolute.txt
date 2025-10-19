@@ -1,0 +1,14 @@
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\bin\Debug\net8.0\BST_Project.exe
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\bin\Debug\net8.0\BST_Project.deps.json
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\bin\Debug\net8.0\BST_Project.runtimeconfig.json
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\bin\Debug\net8.0\BST_Project.dll
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\bin\Debug\net8.0\BST_Project.pdb
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\BST_Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\BST_Project.AssemblyInfoInputs.cache
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\BST_Project.AssemblyInfo.cs
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\BST_Project.csproj.CoreCompileInputs.cache
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\BST_Project.dll
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\refint\BST_Project.dll
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\BST_Project.pdb
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\BST_Project.genruntimeconfig.cache
+C:\Users\Armanes Christopher\source\repos\Visual Binary Search Tree (BST)\Visual Binary Search Tree (BST)\obj\Debug\net8.0\ref\BST_Project.dll
